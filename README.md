@@ -3,4 +3,4 @@ Usage figures come from the [Stack Overflow Developer Survey 2026](https://surve
 
 ## License
 Code is licensed under the Apache License 2.0 (see [LICENSE]).
-`data.js` contains data from the Stack Overflow Developer Survey 2026 and is licensed under the ODbL v1.0.
+[data.js](data.js) contains data from the Stack Overflow Developer Survey 2026 and is licensed under the ODbL v1.0.
